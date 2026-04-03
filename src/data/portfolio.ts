@@ -203,6 +203,25 @@ export const projects: Project[] = [
     ]
   },
   {
+    id: 'canopy-design',
+    title: 'Canopy Design',
+    category: 'Other Creative Work',
+    thumbnail: 'https://i.ibb.co/DfMgVnMW/Canopy-design.png',
+    shortDescription: 'Creative canopy design.',
+    overview: 'Designed a creative and functional canopy structure, focusing on aesthetics and structural integrity.',
+    problem: 'Creating a canopy design that is both visually appealing and practical for its intended use.',
+    process: [
+      'Concept development',
+      'Structural sketching',
+      'Visual refinement'
+    ],
+    tools: ['Adobe Illustrator', 'Adobe Photoshop'],
+    outcome: 'A polished canopy design that effectively balances form and function.',
+    images: [
+      'https://i.ibb.co/DfMgVnMW/Canopy-design.png'
+    ]
+  },
+  {
     id: 'ccocca-logo',
     title: 'CCOCCA Brand Identity',
     category: 'Branding & Logo',

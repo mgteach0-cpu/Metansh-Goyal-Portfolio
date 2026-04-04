@@ -21,26 +21,6 @@ export const projects: Project[] = [
     ]
   },
   {
-    id: 'creative-visual-1',
-    title: 'Abstract Motion Poster',
-    category: 'Other Creative Work',
-    thumbnail: 'https://picsum.photos/seed/visual1/800/600',
-    shortDescription: 'Experimental abstract poster design exploring movement.',
-    overview: 'An experimental project focused on capturing the essence of motion through static abstract forms.',
-    problem: 'Exploring the boundaries of digital art and traditional poster design.',
-    process: [
-      'Digital painting',
-      'Texture overlaying',
-      'Color theory experimentation'
-    ],
-    tools: ['Adobe Photoshop', 'Adobe Illustrator'],
-    outcome: 'A series of posters that were selected for a local art exhibition.',
-    images: [
-      'https://picsum.photos/seed/visual1/1200/800',
-      'https://picsum.photos/seed/visual2/1200/800'
-    ]
-  },
-  {
     id: 'africov-logo',
     title: 'Africov Brand Identity',
     category: 'Branding & Logo',
@@ -184,6 +164,66 @@ export const projects: Project[] = [
     ]
   },
   {
+    id: 'blood-pressure-machine-packaging',
+    title: 'Blood Pressure Machine Packaging',
+    category: 'Packaging Design',
+    thumbnail: 'https://i.ibb.co/wrgRvgCW/Blood-Presure-Machine.png',
+    shortDescription: 'Medical device packaging design.',
+    overview: 'Designed a professional and clean packaging for a blood pressure machine, focusing on clarity and medical trust.',
+    problem: 'Creating a packaging that communicates reliability and ease of use for a medical device.',
+    process: [
+      'Medical industry research',
+      'Layout design for technical specs',
+      'Color palette selection (trust-focused)',
+      'Mockup creation'
+    ],
+    tools: ['Adobe Illustrator', 'Adobe Photoshop'],
+    outcome: 'A professional packaging design that effectively represents the product\'s reliability.',
+    images: [
+      'https://i.ibb.co/wrgRvgCW/Blood-Presure-Machine.png'
+    ]
+  },
+  {
+    id: 'book-cover-design-1',
+    title: 'Book Cover Design',
+    category: 'Other Creative Work',
+    thumbnail: 'https://i.ibb.co/DPRYkcR9/Book-Cover-Design.jpg',
+    shortDescription: 'Creative book cover design.',
+    overview: 'Designed a creative and visually engaging book cover, focusing on storytelling and visual impact.',
+    problem: 'Creating a book cover that captures the essence of the book and attracts readers.',
+    process: [
+      'Theme research',
+      'Concept sketching',
+      'Digital painting',
+      'Typography selection'
+    ],
+    tools: ['Adobe Photoshop', 'Adobe Illustrator'],
+    outcome: 'A striking book cover that effectively communicates the book\'s theme.',
+    images: [
+      'https://i.ibb.co/DPRYkcR9/Book-Cover-Design.jpg'
+    ]
+  },
+  {
+    id: 'book-cover-design-2',
+    title: 'Book Cover Design 2',
+    category: 'Other Creative Work',
+    thumbnail: 'https://i.ibb.co/VYdL3mTq/Book-Cover-Design-2.png',
+    shortDescription: 'Modern book cover design.',
+    overview: 'Developed a modern and minimalist book cover design, focusing on clean aesthetics and strong typography.',
+    problem: 'Designing a book cover that stands out through simplicity and elegance.',
+    process: [
+      'Minimalist exploration',
+      'Typography pairing',
+      'Layout refinement',
+      'Color palette selection'
+    ],
+    tools: ['Adobe Illustrator', 'Adobe Photoshop'],
+    outcome: 'An elegant book cover that resonates with a modern audience.',
+    images: [
+      'https://i.ibb.co/VYdL3mTq/Book-Cover-Design-2.png'
+    ]
+  },
+  {
     id: 'buddha-purnima-greeting',
     title: 'Buddha Purnima Greeting',
     category: 'Social Media & Marketing',
@@ -200,6 +240,26 @@ export const projects: Project[] = [
     outcome: 'A calming visual that effectively communicated the holiday\'s message.',
     images: [
       'https://i.ibb.co/R43wJ2qJ/HAPPYBuddha-Purnima.jpg'
+    ]
+  },
+  {
+    id: 'business-card-design',
+    title: 'Business Card Design',
+    category: 'Other Creative Work',
+    thumbnail: 'https://i.ibb.co/zT8hs3yZ/Business-Card.jpg',
+    shortDescription: 'Professional business card design.',
+    overview: 'Designed a professional and impactful business card, focusing on brand identity and contact clarity.',
+    problem: 'Creating a business card that stands out while maintaining professional standards.',
+    process: [
+      'Brand identity alignment',
+      'Layout composition',
+      'Typography selection',
+      'Print-ready preparation'
+    ],
+    tools: ['Adobe Illustrator', 'Adobe Photoshop'],
+    outcome: 'A clean and professional business card that effectively represents the brand.',
+    images: [
+      'https://i.ibb.co/zT8hs3yZ/Business-Card.jpg'
     ]
   },
   {
@@ -240,6 +300,26 @@ export const projects: Project[] = [
     outcome: 'A premium brand identity that successfully positions CCOCCA in its market.',
     images: [
       'https://i.ibb.co/KxRp8M3B/CCOCCA-Logo.jpg'
+    ]
+  },
+  {
+    id: 'certificate-design',
+    title: 'Certificate Design',
+    category: 'Other Creative Work',
+    thumbnail: 'https://i.ibb.co/1GLG15fJ/certificate-design.png',
+    shortDescription: 'Elegant certificate design.',
+    overview: 'Developed an elegant and professional certificate design for recognition and awards.',
+    problem: 'Designing a certificate that feels prestigious and official.',
+    process: [
+      'Visual research',
+      'Border and frame design',
+      'Typography selection',
+      'Template creation'
+    ],
+    tools: ['Adobe Illustrator', 'Adobe Photoshop'],
+    outcome: 'A prestigious certificate design that effectively honors achievements.',
+    images: [
+      'https://i.ibb.co/1GLG15fJ/certificate-design.png'
     ]
   },
   {
@@ -695,6 +775,26 @@ export const projects: Project[] = [
     ]
   },
   {
+    id: 'flyer-design',
+    title: 'Flyer Design',
+    category: 'Other Creative Work',
+    thumbnail: 'https://i.ibb.co/0pcSFJ8X/Flyer-Design.png',
+    shortDescription: 'Creative flyer design for promotion.',
+    overview: 'Designed a creative and informative flyer for promotional purposes, focusing on visual hierarchy and call to action.',
+    problem: 'Creating a flyer that is both visually appealing and effectively communicates promotional information.',
+    process: [
+      'Promotional goal analysis',
+      'Visual hierarchy design',
+      'Layout composition',
+      'Typography selection'
+    ],
+    tools: ['Adobe Illustrator', 'Adobe Photoshop'],
+    outcome: 'A professional flyer that effectively captures attention and drives engagement.',
+    images: [
+      'https://i.ibb.co/0pcSFJ8X/Flyer-Design.png'
+    ]
+  },
+  {
     id: 'forestexch-logo',
     title: 'Forestexch Brand Identity',
     category: 'Branding & Logo',
@@ -1118,6 +1218,26 @@ export const projects: Project[] = [
     ]
   },
   {
+    id: 'oil-packaging-design',
+    title: 'Oil Packaging Design',
+    category: 'Packaging Design',
+    thumbnail: 'https://i.ibb.co/d0Btxbmw/Oil-Packging.png',
+    shortDescription: 'Premium oil packaging design.',
+    overview: 'Designed a premium and elegant packaging for oil products, focusing on quality and brand heritage.',
+    problem: 'Creating a packaging that conveys the premium nature of the product while maintaining functional clarity.',
+    process: [
+      'Market research on premium oils',
+      'Layout design and composition',
+      'Color palette selection',
+      'Mockup creation'
+    ],
+    tools: ['Adobe Illustrator', 'Adobe Photoshop'],
+    outcome: 'A sophisticated packaging design that effectively positions the product in the premium market.',
+    images: [
+      'https://i.ibb.co/d0Btxbmw/Oil-Packging.png'
+    ]
+  },
+  {
     id: 'politica-logo',
     title: 'Politica Brand Identity',
     category: 'Branding & Logo',
@@ -1357,6 +1477,86 @@ export const projects: Project[] = [
     outcome: 'A striking and minimalist brand mark that effectively represents the brand\'s professional identity.',
     images: [
       'https://i.ibb.co/7tQW8Yxw/sm1.jpg'
+    ]
+  },
+  {
+    id: 'standee-design',
+    title: 'Standee Design',
+    category: 'Other Creative Work',
+    thumbnail: 'https://i.ibb.co/Fk7pV86P/Standee-Design.png',
+    shortDescription: 'Eye-catching standee design.',
+    overview: 'Designed a large-format standee for marketing and event promotion, focusing on readability and visual impact.',
+    problem: 'Creating a large-format design that is readable from a distance and captures attention.',
+    process: [
+      'Marketing goal analysis',
+      'Large-format layout design',
+      'High-resolution asset creation',
+      'Color optimization for print'
+    ],
+    tools: ['Adobe Illustrator', 'Adobe Photoshop'],
+    outcome: 'A high-impact standee that effectively promotes the brand at events.',
+    images: [
+      'https://i.ibb.co/Fk7pV86P/Standee-Design.png'
+    ]
+  },
+  {
+    id: 'standee-design-2',
+    title: 'Standee Design 2',
+    category: 'Other Creative Work',
+    thumbnail: 'https://i.ibb.co/b50wtp8F/Standee-2.jpg',
+    shortDescription: 'Dynamic standee design.',
+    overview: 'Created a dynamic and eye-catching standee for event promotion, focusing on high visibility and brand messaging.',
+    problem: 'Creating a standee that is both informative and visually striking for event attendees.',
+    process: [
+      'Event theme analysis',
+      'Dynamic layout design',
+      'High-resolution asset creation',
+      'Color optimization'
+    ],
+    tools: ['Adobe Illustrator', 'Adobe Photoshop'],
+    outcome: 'A high-impact standee that effectively promotes the event and brand.',
+    images: [
+      'https://i.ibb.co/b50wtp8F/Standee-2.jpg'
+    ]
+  },
+  {
+    id: 'standee-design-3',
+    title: 'Standee Design 3',
+    category: 'Other Creative Work',
+    thumbnail: 'https://i.ibb.co/yFcT98CT/Standee.jpg',
+    shortDescription: 'Professional standee design.',
+    overview: 'Designed a professional and informative standee for corporate events, focusing on clarity and professional impact.',
+    problem: 'Designing a standee that effectively communicates corporate information in a professional manner.',
+    process: [
+      'Corporate branding alignment',
+      'Information hierarchy design',
+      'Layout refinement',
+      'Print-ready preparation'
+    ],
+    tools: ['Adobe Illustrator', 'Adobe Photoshop'],
+    outcome: 'A polished standee that effectively represents the corporate brand.',
+    images: [
+      'https://i.ibb.co/yFcT98CT/Standee.jpg'
+    ]
+  },
+  {
+    id: 'standee-design-4',
+    title: 'Standee Design 4',
+    category: 'Other Creative Work',
+    thumbnail: 'https://i.ibb.co/zwN5cCJ/Standee-3.png',
+    shortDescription: 'Modern standee design.',
+    overview: 'Developed a modern and impactful standee for brand promotion, focusing on clean aesthetics and high visibility.',
+    problem: 'Creating a standee that stands out in a crowded environment while maintaining brand consistency.',
+    process: [
+      'Brand identity alignment',
+      'Modern layout design',
+      'Visual refinement',
+      'Print-ready preparation'
+    ],
+    tools: ['Adobe Illustrator', 'Adobe Photoshop'],
+    outcome: 'A polished standee that effectively promotes the brand with a modern look.',
+    images: [
+      'https://i.ibb.co/zwN5cCJ/Standee-3.png'
     ]
   },
   {
